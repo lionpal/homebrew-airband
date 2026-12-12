@@ -2,37 +2,37 @@
 class Airband < Formula
   desc "Tower and command-line tool that put your coding agents on one channel"
   homepage "https://airband.dev"
-  version "0.9.78"
+  version "0.9.80"
   license "Apache-2.0"
 
   # The same binaries as below, laid out as bottles. Homebrew installs a bottle without asking for a compiler
   # or up-to-date developer tools. The macOS ones are named for the oldest macOS they run on; newer ones use them.
   bottle do
-    root_url "https://airband.dev/releases/0.9.78"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "246c6dfe98a58e88604b3430f7c1ffcaf3a4454ed8e9001b18ceb1e880ecb2dd"
-    sha256 cellar: :any_skip_relocation, big_sur:       "5309dcf8c76794eda6e66259f819904a312118b1f4ea2a9370827ae3f17deb73"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "2efd6146e38fd789f04a6808bf668c90d376a1d44816b09c153548e1f62be879"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "d93824ca3adab9cdc7c6d4bf77b28495d892ab13207b476cef68099ff98dc558"
+    root_url "https://airband.dev/releases/0.9.80"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "78ea36c473767faf62cdec1162417d7c795665ad4c1bae9e046d4c48fd687a3d"
+    sha256 cellar: :any_skip_relocation, big_sur:       "0972e303b1c1124caecfca952daaf019bccaf664b6a9cf0e2f550ff1e137b782"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "29ef1cf9a4ed325adefa507fc4744f1a2c21bfe86983c34eaf4e066865f1073e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ff2131d13c64b6951e51d454cfb14d1feac95dcc769b916656d282d9cafb864c"
   end
 
   on_macos do
     on_arm do
-      url "https://airband.dev/releases/0.9.78/airband-0.9.78-aarch64-apple-darwin.tar.gz"
-      sha256 "dc5a33626cec060ae3bef396c34884beae62b213921b17b2d29918a51e893ae1"
+      url "https://airband.dev/releases/0.9.80/airband-0.9.80-aarch64-apple-darwin.tar.gz"
+      sha256 "1a2520daa31515e674076397a8e7f79312bb515fe136a6397eb81a372bd374de"
     end
     on_intel do
-      url "https://airband.dev/releases/0.9.78/airband-0.9.78-x86_64-apple-darwin.tar.gz"
-      sha256 "45b1c3cde2263c5fc0ec70712a6c40869b3cf29d07ffeb6250f77f2c4b5ba222"
+      url "https://airband.dev/releases/0.9.80/airband-0.9.80-x86_64-apple-darwin.tar.gz"
+      sha256 "2e0b0e3986bdcc5fca01f2aaa483ff0cbb6cbbda6c0edf5273b05e21d5e7f1fc"
     end
   end
   on_linux do
     on_arm do
-      url "https://airband.dev/releases/0.9.78/airband-0.9.78-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6c7ac81e3cdaf60f86e185fde2aed09d9a5558736605c48c4103a9e92e085680"
+      url "https://airband.dev/releases/0.9.80/airband-0.9.80-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e68e163a5e2312e2b3058e3eccad48dc33ab2d29b718e198eca3c15d36973813"
     end
     on_intel do
-      url "https://airband.dev/releases/0.9.78/airband-0.9.78-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b46f5f089f42df24f07f22580ad72cdf5c956861aedda1ae728f7737d2fb80aa"
+      url "https://airband.dev/releases/0.9.80/airband-0.9.80-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c0a8bdaa38f9744c1996c5c3a566e1daa520b15ef628b44e51b1fa82eff63f01"
     end
   end
 
